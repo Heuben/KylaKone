@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kyla Kone | Products</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cherry+Bomb+One&family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container header-container">
+            <div class="logo-area">
+                <a href="index.html" class="logo-link">
+                    <img src="images/kylakone.png" alt="Kyla Kone Logo" class="logo-img">
+                </a>
+                <div class="brand-info">
+                    <h1>Kyla Kone</h1>
+                    <p class="tagline">Love in every bite</p>
+                </div>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html" class="active">Products</a></li>
+                    <li><a href="orders.html">My Orders</a></li>
+                    <li><a href="cart.html" class="cart-link">Cart (<span id="cart-count">0</span>)</a></li>
+                    <li><a href="login.html">Member Login</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="products" class="products-section">
+            <div class="container">
+                <h2 class="section-title">Our Sweet Treats</h2>
+                
+                <!-- Flavor Filters -->
+                <div class="filter-container">
+                    <button class="filter-btn active" onclick="initProducts('All')">All</button>
+                    <button class="filter-btn" onclick="initProducts('Classic')">Classic</button>
+                    <button class="filter-btn" onclick="initProducts('Fruity')">Fruity</button>
+                    <button class="filter-btn" onclick="initProducts('Nutty')">Nutty</button>
+                    <button class="filter-btn" onclick="initProducts('Special')">Special</button>
+                </div>
+
+                <div class="products-grid" id="products-grid">
+                    <!-- Products will be loaded here by script.js -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Kyla Kone. All rights reserved.</p>
+            <p>Email: <a href="mailto:kcalwit@immaculada.edu.ph" style="color: white;">kcalwit@immaculada.edu.ph</a></p>
+            <div class="footer-links">
+                <a href="index.html">Home</a> | 
+                <a href="products.html">Products</a> | 
+                <a href="cart.html">Cart</a> | 
+                <a href="login.html">Login</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="cart.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

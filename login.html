@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kyla Kone | Login</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cherry+Bomb+One&family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container header-container">
+            <div class="logo-area">
+                <a href="index.html" class="logo-link">
+                    <img src="images/kylakone.png" alt="Kyla Kone Logo" class="logo-img">
+                </a>
+                <div class="brand-info">
+                    <h1>Kyla Kone</h1>
+                    <p class="tagline">Love in every bite</p>
+                </div>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="orders.html">My Orders</a></li>
+                    <li><a href="cart.html" class="cart-link">Cart (<span id="cart-count">0</span>)</a></li>
+                    <li><a href="login.html" class="active">Member Login</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="login-section">
+            <div class="container">
+                <div class="login-container">
+                    <h2 class="section-title">Member Login</h2>
+                    <form id="login-form">
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" placeholder="Enter your email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="password">Password</label>
+                            <input type="password" id="password" placeholder="Enter your password" required>
+                        </div>
+                        <button type="submit" class="login-submit">Login</button>
+                    </form>
+                    <p class="login-footer">Don't have an account? <a href="#">Sign up now!</a></p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Kyla Kone. All rights reserved.</p>
+            <p>Email: <a href="mailto:kcalwit@immaculada.edu.ph" style="color: white;">kcalwit@immaculada.edu.ph</a></p>
+            <div class="footer-links">
+                <a href="index.html">Home</a> | 
+                <a href="products.html">Products</a> | 
+                <a href="cart.html">Cart</a> | 
+                <a href="login.html">Login</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="cart.js"></script>
+    <script>
+        document.getElementById('login-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert('Welcome back, Sweetie!');
+            window.location.href = 'index.html';
+        });
+    </script>
+</body>
+</html>
